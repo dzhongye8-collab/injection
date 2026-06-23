@@ -27,7 +27,7 @@ Customer user = (Customer)session.getAttribute("user");
 
 <tr>
 <td>2</td>
-<td>サーモン</td>
+<td>オニオンサーモン</td>
 <td>100</td>
 </tr>
 
